@@ -45,7 +45,7 @@ end)
     local interiorId = GetInteriorAtCoords( 0.0, 0.0, 0.0 )
     ActivateInteriorEntitySet( interiorId, entitySet )
 ```
-
+*check Extra Info for how to get coords*
 - `interiorId` - interior id of the mlo, used to activate the entity set
 - coordinates inside `GetInteriorAtCoords` are coordinates of the mlo (inside the interior)
 - `entitySet` - name of the entity set to activate (example: `gcom_lc_garage_1`)
@@ -61,7 +61,7 @@ end)
     local interiorId = GetInteriorAtCoords( 0.0, 0.0, 0.0 )
     DeactivateInteriorEntitySet( interiorId, entitySet )
 ```
-
+*check Extra Info for how to get coords*
 - `interiorId` - interior id of the mlo, used to deactivate the entity set
 - coordinates inside `GetInteriorAtCoords` are coordinates of the mlo (inside the interior)
 - `entitySet` - name of the entity set to deactivate (example: `gcom_lc_garage_1`)
