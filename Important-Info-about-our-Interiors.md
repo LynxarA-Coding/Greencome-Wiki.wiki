@@ -29,4 +29,7 @@ However, 2545 is not the latest build, so I recommend using the latest build `29
 4. Save the texture and go all the way back in the OpenIV
 5. Replace the texture in the YTD library and save it
 
-If you still have questions, you can check this video guide [video](https://youtu.be/WNIQKLO5qHE)
+If you still have questions, you can check this video guide:
+
+[<img src="https://img.youtube.com/vi/WNIQKLO5qHE/hqdefault.jpg" width="400" height="300"
+/>](https://www.youtube.com/embed/WNIQKLO5qHE)
