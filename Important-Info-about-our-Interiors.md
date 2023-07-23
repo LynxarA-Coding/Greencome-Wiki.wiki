@@ -10,7 +10,9 @@ Before you download the interior, make sure that you have everything you need to
 - [GameConfig for the Latest Update](https://ru.gta5-mods.com/misc/gta-5-gameconfig-300-cars)
 - [OpenIV to install mods](https://openiv.com/)
 
-**If you have trouble with the installation, I recommend watching the video:** [video](https://www.youtube.com/watch?v=xJMhUqOh2Os)
+**If you have trouble with the installation, I recommend watching the video:**
+[<img src="https://img.youtube.com/vi/xJMhUqOh2Os/hqdefault.jpg" width="400" height="300"
+/>](https://www.youtube.com/embed/xJMhUqOh2Os)
 
 ## 🐌 FiveM
 
