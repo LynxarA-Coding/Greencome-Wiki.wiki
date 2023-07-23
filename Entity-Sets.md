@@ -86,3 +86,4 @@ end)
 - You **MUST** use `RefreshInterior` after activating or deactivating the entity set, otherwise the entity set will be activated or deactivated, but the changes will not be visible.
 - If you activate an entity set, you **MUST** deactivate it before activating another entity set, otherwise the sets will overlap.
 - You can use `IsInteriorEntitySetActive` to check if the entity set is active or not. [link](https://docs.fivem.net/natives/?_0x35F7DD45E8C0A16D)
+- To get coordinates you can use `/acoord` command on the server
